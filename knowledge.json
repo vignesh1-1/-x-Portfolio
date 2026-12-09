@@ -655,16 +655,16 @@
       "Top machine learning project"
     ],
     "answers": [
-      "My strongest AI project is CYANX AI, the semantic retrieval assistant running this chat, which projects user inputs into a 384-dimensional vector space in under 50ms[cite: 2].",
-      "CYANX AI is my top AI project! It uses FastAPI and the all-MiniLM-L6-v2 SentenceTransformer to deliver low-latency semantic search across my engineering bio[cite: 2].",
-      "The assistant you're speaking with right now! It features custom semantic cosine similarity search deployed on an asynchronous Python FastAPI backend[cite: 2].",
+      "My strongest AI project is CYANX AI, the semantic retrieval assistant running this chat, which projects user inputs into a 384-dimensional vector space in under 50ms.",
+      "CYANX AI is my top AI project! It uses FastAPI and the all-MiniLM-L6-v2 SentenceTransformer to deliver low-latency semantic search across my engineering bio.",
+      "The assistant you're speaking with right now! It features custom semantic cosine similarity search deployed on an asynchronous Python FastAPI backend.",
       "I consider CYANX AI my signature machine learning build because it eliminates sluggish external LLM wrappers in favor of lightweight local vector inference.",
-      "My premier AI project is this portfolio's active retrieval pipeline, which processes queries via all-MiniLM-L6-v2 without relying on paid black-box APIs[cite: 2, 14].",
-      "CYANX AI! It showcases my ability to integrate dense transformer embeddings with non-blocking ASGI event loops for instant query responses[cite: 2].",
-      "This conversational AI assistant is my strongest build—handling real-time vector projections and sub-second token matching entirely through FastAPI[cite: 2, 14].",
-      "My strongest AI project is CYANX AI, combining dense semantic search, custom telemetry tracking, and an interactive holographic terminal UI[cite: 2, 14].",
-      "CYANX AI stands out as my strongest project because it turns raw documentation into a high-performance vector retrieval engine[cite: 2, 14].",
-      "Without doubt, this live semantic assistant! It demonstrates fast tensor operations, vector similarity math, and clean REST architecture[cite: 2, 14]."
+      "My premier AI project is this portfolio's active retrieval pipeline, which processes queries via all-MiniLM-L6-v2 without relying on paid black-box APIs.",
+      "CYANX AI! It showcases my ability to integrate dense transformer embeddings with non-blocking ASGI event loops for instant query responses.",
+      "This conversational AI assistant is my strongest build—handling real-time vector projections and sub-second token matching entirely through FastAPI.",
+      "My strongest AI project is CYANX AI, combining dense semantic search, custom telemetry tracking, and an interactive holographic terminal UI.",
+      "CYANX AI stands out as my strongest project because it turns raw documentation into a high-performance vector retrieval engine.",
+      "Without doubt, this live semantic assistant! It demonstrates fast tensor operations, vector similarity math, and clean REST architecture."
     ]
   },
   {
@@ -675,16 +675,16 @@
       "MLOps and model serving"
     ],
     "answers": [
-      "I containerize lightweight FastAPI applications using Docker and serve inference endpoints through Uvicorn on cloud platforms like Render[cite: 2, 4, 14].",
-      "My deployment workflow involves pre-computing static embedding matrices in memory and serving dynamic vector inference via async ASGI workers[cite: 2, 14].",
-      "I use multi-stage Docker builds to package Python dependencies and transformer weights into minimal, production-ready container images[cite: 4, 14].",
-      "I deploy models by exposing RESTful prediction endpoints in FastAPI, guarded by Pydantic schema validation and CORS security rules[cite: 4, 14].",
-      "To keep cloud deployments sub-50ms, I cache tensor embeddings in memory on Linux instances and automate deploys via GitHub Actions[cite: 2, 4, 14].",
-      "I avoid heavy container bloat by selecting optimized small-footprint models like all-MiniLM-L6-v2 and serving them with Uvicorn[cite: 2, 14].",
-      "My deployment pipeline pairs automated Git repository hooks with cloud containers, ensuring continuous deployment with zero downtime[cite: 4, 14].",
-      "I serve ML models using asynchronous Python microservices, allowing non-blocking I/O while tokenizing and ranking user queries concurrently[cite: 2, 14].",
-      "I build dedicated inference routes with custom health-check endpoints, memory guards, and latency telemetry to monitor production health[cite: 4, 14].",
-      "Deployments are structured with Docker for environment consistency, Uvicorn for concurrency, and cloud-hosted ASGI backends[cite: 14]."
+      "I containerize lightweight FastAPI applications using Docker and serve inference endpoints through Uvicorn on cloud platforms like Render.",
+      "My deployment workflow involves pre-computing static embedding matrices in memory and serving dynamic vector inference via async ASGI workers.",
+      "I use multi-stage Docker builds to package Python dependencies and transformer weights into minimal, production-ready container images.",
+      "I deploy models by exposing RESTful prediction endpoints in FastAPI, guarded by Pydantic schema validation and CORS security rules.",
+      "To keep cloud deployments sub-50ms, I cache tensor embeddings in memory on Linux instances and automate deploys via GitHub Actions.",
+      "I avoid heavy container bloat by selecting optimized small-footprint models like all-MiniLM-L6-v2 and serving them with Uvicorn.",
+      "My deployment pipeline pairs automated Git repository hooks with cloud containers, ensuring continuous deployment with zero downtime.",
+      "I serve ML models using asynchronous Python microservices, allowing non-blocking I/O while tokenizing and ranking user queries concurrently.",
+      "I build dedicated inference routes with custom health-check endpoints, memory guards, and latency telemetry to monitor production health.",
+      "Deployments are structured with Docker for environment consistency, Uvicorn for concurrency, and cloud-hosted ASGI backends."
     ]
   },
   {
@@ -695,16 +695,16 @@
       "Core tools and stack"
     ],
     "answers": [
-      "My core tools are Python, FastAPI, and Flask on the backend, paired with modern ES6+ JavaScript, HTML5, and CSS3 on the client[cite: 2].",
-      "I primarily engineer with Python (FastAPI/Flask) for APIs, PostgreSQL and MySQL for relational data, and Vanilla JavaScript for frontends[cite: 2, 14].",
-      "My daily stack includes Python, FastAPI, relational SQL engines (Postgres, SQLite, MySQL), Docker, Git, and Three.js for 3D graphics[cite: 2, 4, 14].",
-      "For backend systems I rely on FastAPI and Flask; for databases I use PostgreSQL and MySQL; and for frontends I write clean Vanilla JS[cite: 2, 14].",
-      "My core stack centers on high-throughput Python backends, Pydantic type safety, relational database modeling, and responsive modern web design[cite: 2, 4, 14].",
-      "I build production systems using Python, FastAPI, Java, C++, SQLite, PostgreSQL, and Google Firebase[cite: 2, 4, 14].",
-      "My primary development arsenal consists of Python 3, FastAPI ASGI servers, modern JavaScript, CSS Glassmorphism, and Docker containers[cite: 2, 4, 14].",
-      "I specialize in Python and FastAPI for machine learning and REST APIs, backed by structured SQL storage and WebGL visualizations[cite: 2, 14].",
-      "My stack features Python (FastAPI/Flask), SQL databases, Git version control, Docker containerization, and modern browser APIs[cite: 2, 4, 14].",
-      "From database indexing in PostgreSQL to async endpoint routing in FastAPI and client-side rendering with Vanilla JS, that is my core toolkit[cite: 2, 14]."
+      "My core tools are Python, FastAPI, and Flask on the backend, paired with modern ES6+ JavaScript, HTML5, and CSS3 on the client.",
+      "I primarily engineer with Python (FastAPI/Flask) for APIs, PostgreSQL and MySQL for relational data, and Vanilla JavaScript for frontends.",
+      "My daily stack includes Python, FastAPI, relational SQL engines (Postgres, SQLite, MySQL), Docker, Git, and Three.js for 3D graphics.",
+      "For backend systems I rely on FastAPI and Flask; for databases I use PostgreSQL and MySQL; and for frontends I write clean Vanilla JS.",
+      "My core stack centers on high-throughput Python backends, Pydantic type safety, relational database modeling, and responsive modern web design.",
+      "I build production systems using Python, FastAPI, Java, C++, SQLite, PostgreSQL, and Google Firebase.",
+      "My primary development arsenal consists of Python 3, FastAPI ASGI servers, modern JavaScript, CSS Glassmorphism, and Docker containers.",
+      "I specialize in Python and FastAPI for machine learning and REST APIs, backed by structured SQL storage and WebGL visualizations.",
+      "My stack features Python (FastAPI/Flask), SQL databases, Git version control, Docker containerization, and modern browser APIs.",
+      "From database indexing in PostgreSQL to async endpoint routing in FastAPI and client-side rendering with Vanilla JS, that is my core toolkit."
     ]
   },
   {
@@ -715,16 +715,16 @@
       "How do you build software?"
     ],
     "answers": [
-      "I follow a six-stage lifecycle: Discover, Analyze, Engineer, Prototype, Launch, and Maintain to ensure resilient architectures[cite: 2, 4].",
-      "My philosophy is: 'Building dependable software means engineering systems that remain resilient when the unexpected happens.'[cite: 2, 4]",
-      "I approach systems by mapping data flows, defining strict Pydantic schemas, and isolating infrastructure boundaries before writing code[cite: 2, 4, 14].",
-      "I prioritize non-blocking asynchronous architectures, type-safe data contracts, and defensive error handling across all API routes[cite: 2, 4, 14].",
-      "I begin by establishing the technical trade-offs—such as choosing lightweight SQLite over MySQL or Firebase over custom backends based on constraints[cite: 4, 14].",
-      "My engineering workflow focuses on decoupled architectures where frontend viewports, ASGI backends, and storage layers scale independently[cite: 2].",
-      "I design systems with observability in mind, incorporating response latency badges, status codes, and atomic audit logging from day one[cite: 2, 4].",
-      "I build with a production-first mindset: optimizing database indexes, eliminating redundant dependencies, and containerizing early[cite: 2, 4, 14].",
-      "Every architecture starts with clear endpoint specs, relational normalization, and automated validation to prevent runtime crashes[cite: 2, 4, 14].",
-      "My approach balances speed with reliability—shipping fast prototypes that are strictly typed, secure, and ready to scale[cite: 2, 4, 14]."
+      "I follow a six-stage lifecycle: Discover, Analyze, Engineer, Prototype, Launch, and Maintain to ensure resilient architectures.",
+      "My philosophy is: 'Building dependable software means engineering systems that remain resilient when the unexpected happens.'",
+      "I approach systems by mapping data flows, defining strict Pydantic schemas, and isolating infrastructure boundaries before writing code.",
+      "I prioritize non-blocking asynchronous architectures, type-safe data contracts, and defensive error handling across all API routes.",
+      "I begin by establishing the technical trade-offs—such as choosing lightweight SQLite over MySQL or Firebase over custom backends based on constraints.",
+      "My engineering workflow focuses on decoupled architectures where frontend viewports, ASGI backends, and storage layers scale independently.",
+      "I design systems with observability in mind, incorporating response latency badges, status codes, and atomic audit logging from day one.",
+      "I build with a production-first mindset: optimizing database indexes, eliminating redundant dependencies, and containerizing early.",
+      "Every architecture starts with clear endpoint specs, relational normalization, and automated validation to prevent runtime crashes.",
+      "My approach balances speed with reliability—shipping fast prototypes that are strictly typed, secure, and ready to scale."
     ]
   },
   {
@@ -735,16 +735,16 @@
       "Technglobal Pvt Ltd internship"
     ],
     "answers": [
-      "I completed a 2-month software engineering internship at Technglobal Pvt Ltd from June to August 2026[cite: 2, 14].",
-      "At Technglobal, I engineered and deployed BITS RADAR, a comprehensive bug tracking system built with Python, Flask, and SQLite[cite: 2, 14].",
-      "During my time at Technglobal, I contributed backend components and UI improvements to enterprise banking software called XAND[cite: 2, 14].",
-      "My Technglobal internship provided hands-on experience in full-stack Python development, relational database schemas, and agile SDLC sprints[cite: 2, 14].",
-      "I collaborated directly with QA engineers and senior developers at Technglobal to design role-based access control and audit trail features[cite: 2, 14].",
-      "At Technglobal, I worked on enterprise banking workflows and bug triage systems, focusing on data integrity and low-latency endpoints[cite: 2, 14].",
-      "The highlight of my Technglobal internship was building BITS RADAR from scratch and shipping it to production on Render[cite: 2, 14].",
-      "Technglobal gave me practical enterprise experience in writing RESTful APIs, securing database transactions, and building modular microservices[cite: 2, 14].",
-      "I strengthened my backend fundamentals at Technglobal by designing parameterized SQL queries, session middleware, and analytics boards[cite: 2, 4, 14].",
-      "My internship at Technglobal verified my capability to take complex enterprise software requirements and deliver dependable platforms[cite: 2, 14]."
+      "I completed a 2-month software engineering internship at Technglobal Pvt Ltd from June to August 2026.",
+      "At Technglobal, I engineered and deployed BITS RADAR, a comprehensive bug tracking system built with Python, Flask, and SQLite.",
+      "During my time at Technglobal, I contributed backend components and UI improvements to enterprise banking software called XAND.",
+      "My Technglobal internship provided hands-on experience in full-stack Python development, relational database schemas, and agile SDLC sprints.",
+      "I collaborated directly with QA engineers and senior developers at Technglobal to design role-based access control and audit trail features.",
+      "At Technglobal, I worked on enterprise banking workflows and bug triage systems, focusing on data integrity and low-latency endpoints.",
+      "The highlight of my Technglobal internship was building BITS RADAR from scratch and shipping it to production on Render.",
+      "Technglobal gave me practical enterprise experience in writing RESTful APIs, securing database transactions, and building modular microservices.",
+      "I strengthened my backend fundamentals at Technglobal by designing parameterized SQL queries, session middleware, and analytics boards.",
+      "My internship at Technglobal verified my capability to take complex enterprise software requirements and deliver dependable platforms."
     ]
   },
   {
@@ -755,16 +755,16 @@
       "BITS RADAR responsibilities"
     ],
     "answers": [
-      "I was the lead engineer for BITS RADAR, designing the complete backend architecture, database schemas, and RESTful APIs using Python and Flask[cite: 2, 4, 14].",
-      "I architected the Role-Based Access Control (RBAC) system in BITS RADAR, ensuring strict permission boundaries between QA, Devs, and Admins[cite: 2, 4, 14].",
-      "I implemented bulk ticket operations, atomic audit trails, and status update endpoints to streamline high-volume issue tracking[cite: 2, 4, 14].",
-      "I integrated SQLite for local testing and MySQL for production persistence, using parameterized queries to safeguard ticket records[cite: 4, 14].",
-      "I connected Chart.js analytics to Flask aggregate endpoints, providing real-time visual telemetry on bug resolution velocity[cite: 4, 14].",
-      "I designed responsive Bootstrap user interfaces and secured session middleware to prevent unauthorized ticket modifications[cite: 2, 4, 14].",
-      "My role covered the full lifecycle of BITS RADAR: system design, API routing, unit testing, and deploying the platform to Render[cite: 2, 4, 14].",
-      "I optimized the BITS RADAR ticket query pipelines to deliver sub-15ms response times across sprint boards[cite: 14].",
-      "I developed the administrative dashboard, user authentication routes, and audit log tracking for all ticket lifecycle events[cite: 2, 4, 14].",
-      "I built and shipped BITS RADAR during my Technglobal internship, achieving 94% test coverage and full RBAC enforcement[cite: 2, 14]."
+      "I was the lead engineer for BITS RADAR, designing the complete backend architecture, database schemas, and RESTful APIs using Python and Flask.",
+      "I architected the Role-Based Access Control (RBAC) system in BITS RADAR, ensuring strict permission boundaries between QA, Devs, and Admins.",
+      "I implemented bulk ticket operations, atomic audit trails, and status update endpoints to streamline high-volume issue tracking.",
+      "I integrated SQLite for local testing and MySQL for production persistence, using parameterized queries to safeguard ticket records.",
+      "I connected Chart.js analytics to Flask aggregate endpoints, providing real-time visual telemetry on bug resolution velocity.",
+      "I designed responsive Bootstrap user interfaces and secured session middleware to prevent unauthorized ticket modifications.",
+      "My role covered the full lifecycle of BITS RADAR: system design, API routing, unit testing, and deploying the platform to Render.",
+      "I optimized the BITS RADAR ticket query pipelines to deliver sub-15ms response times across sprint boards.",
+      "I developed the administrative dashboard, user authentication routes, and audit log tracking for all ticket lifecycle events.",
+      "I built and shipped BITS RADAR during my Technglobal internship, achieving 94% test coverage and full RBAC enforcement."
     ]
   },
   {
@@ -775,16 +775,16 @@
       "How does RBAC work in BITS RADAR?"
     ],
     "answers": [
-      "BITS RADAR uses Role-Based Access Control to enforce strict separation of duties between QA Testers, Developers, and System Administrators[cite: 4, 14].",
-      "The RBAC system guards every REST endpoint using session middleware, verifying user role tokens before processing ticket operations[cite: 4, 14].",
-      "QA Testers can log bugs and submit reproduction steps, Developers can claim and patch tickets, and Admins oversee user permissions[cite: 4, 14].",
-      "RBAC prevents unauthorized state modifications—for example, Developers cannot delete audit records, and Testers cannot reassign admin privileges[cite: 4, 14].",
-      "Every privileged action in BITS RADAR is tied to an atomic audit trail recording the exact user ID, role, timestamp, and modification payload[cite: 2, 4, 14].",
-      "The RBAC implementation prevents privilege escalation attacks by validating permissions both at the UI layer and the backend API controller[cite: 4, 14].",
-      "It allows bulk ticket status updates only for authorized team leads, ensuring sprint boards are not tampered with accidentally[cite: 4, 14].",
-      "User roles are stored as normalized database attributes, checked during session handshake, and cached for fast sub-15ms route execution[cite: 4, 14].",
-      "In BITS RADAR, RBAC ensures compliance with standard software engineering audit requirements across the entire SDLC[cite: 2, 14].",
-      "You can inspect the RBAC trade-offs and architectural decisions directly by opening the BITS RADAR Architecture drawer[cite: 2, 4]."
+      "BITS RADAR uses Role-Based Access Control to enforce strict separation of duties between QA Testers, Developers, and System Administrators.",
+      "The RBAC system guards every REST endpoint using session middleware, verifying user role tokens before processing ticket operations.",
+      "QA Testers can log bugs and submit reproduction steps, Developers can claim and patch tickets, and Admins oversee user permissions.",
+      "RBAC prevents unauthorized state modifications—for example, Developers cannot delete audit records, and Testers cannot reassign admin privileges.",
+      "Every privileged action in BITS RADAR is tied to an atomic audit trail recording the exact user ID, role, timestamp, and modification payload.",
+      "The RBAC implementation prevents privilege escalation attacks by validating permissions both at the UI layer and the backend API controller.",
+      "It allows bulk ticket status updates only for authorized team leads, ensuring sprint boards are not tampered with accidentally.",
+      "User roles are stored as normalized database attributes, checked during session handshake, and cached for fast sub-15ms route execution.",
+      "In BITS RADAR, RBAC ensures compliance with standard software engineering audit requirements across the entire SDLC.",
+      "You can inspect the RBAC trade-offs and architectural decisions directly by opening the BITS RADAR Architecture drawer."
     ]
   },
   {
@@ -795,16 +795,16 @@
       "G Plus AI triage"
     ],
     "answers": [
-      "G+ Bengaluru uses Google Gemini 1.5 API endpoints to automatically triage, summarize, and categorize unstructured citizen grievances[cite: 2, 4, 14].",
-      "When a citizen submits a complaint, Gemini analyzes the semantic text and extracts municipal tags like road damage, water supply, or sanitation[cite: 2, 4, 14].",
-      "Gemini transforms freeform citizen messages into structured JSON containing urgency scores, department tags, and SQL spatial coordinates[cite: 4, 14].",
-      "The AI triage pipeline performs sentiment analysis on complaints to prioritize emergency municipal hazards on live heatmaps[cite: 4, 14].",
-      "It resolves repetitive civic inquiries instantly while routing complex civic tickets to the exact municipal ward officer[cite: 2, 4, 14].",
-      "Gemini integrates with G+ Bengaluru's FastAPI backend, taking complaint strings and generating structured spatial database records[cite: 2, 4, 14].",
-      "By offloading manual grievance classification to Gemini, G+ Bengaluru achieves 96% AI accuracy in ticket categorization[cite: 2, 4].",
-      "The model analyzes historical complaint patterns to generate live telemetry summaries for administrative pulse monitoring[cite: 2, 4, 14].",
-      "Gemini acts as an intelligent intermediary between unstructured citizen inputs and the platform's spatial PostgreSQL database[cite: 4, 14].",
-      "You can inspect how Gemini communicates with the Leaflet.js client and FastAPI server inside the G+ Architecture drawer[cite: 4]."
+      "G+ Bengaluru uses Google Gemini 1.5 API endpoints to automatically triage, summarize, and categorize unstructured citizen grievances.",
+      "When a citizen submits a complaint, Gemini analyzes the semantic text and extracts municipal tags like road damage, water supply, or sanitation.",
+      "Gemini transforms freeform citizen messages into structured JSON containing urgency scores, department tags, and SQL spatial coordinates.",
+      "The AI triage pipeline performs sentiment analysis on complaints to prioritize emergency municipal hazards on live heatmaps.",
+      "It resolves repetitive civic inquiries instantly while routing complex civic tickets to the exact municipal ward officer.",
+      "Gemini integrates with G+ Bengaluru's FastAPI backend, taking complaint strings and generating structured spatial database records.",
+      "By offloading manual grievance classification to Gemini, G+ Bengaluru achieves 96% AI accuracy in ticket categorization.",
+      "The model analyzes historical complaint patterns to generate live telemetry summaries for administrative pulse monitoring.",
+      "Gemini acts as an intelligent intermediary between unstructured citizen inputs and the platform's spatial PostgreSQL database.",
+      "You can inspect how Gemini communicates with the Leaflet.js client and FastAPI server inside the G+ Architecture drawer."
     ]
   },
   {
@@ -815,16 +815,16 @@
       "Transformer model used"
     ],
     "answers": [
-      "I use Hugging Face's all-MiniLM-L6-v2 model from the SentenceTransformers library[cite: 2, 14].",
-      "The semantic search pipeline is powered by all-MiniLM-L6-v2, which projects input text into a 384-dimensional dense vector space[cite: 2, 14].",
-      "I chose all-MiniLM-L6-v2 because it provides a near-perfect balance of semantic accuracy, tiny memory footprint, and sub-50ms inference[cite: 2, 14].",
-      "all-MiniLM-L6-v2 transforms natural language questions into normalized 384D mathematical tensors for cosine similarity comparisons[cite: 2, 14].",
-      "The model runs locally within my Python FastAPI environment, avoiding high latency and recurring costs associated with cloud LLM APIs[cite: 2, 14].",
-      "It is a 6-layer MiniLM sentence transformer fine-tuned on over 1 billion sentence pairs for clustering and semantic retrieval[cite: 2, 14].",
-      "Because all-MiniLM-L6-v2 is lightweight (under 120MB), it loads directly into RAM on boot for instant cold-start responses[cite: 2, 14].",
-      "The 384-dimensional output vectors are optimized for high-speed dot-product and cosine distance calculations[cite: 2, 14].",
-      "It maps semantically similar phrases like 'tech stack' and 'what languages do you code in' to nearby vector coordinates[cite: 2, 14].",
-      "You can see all-MiniLM-L6-v2 highlighted in the DAG architecture flow diagram right next to this chat window[cite: 2]!"
+      "I use Hugging Face's all-MiniLM-L6-v2 model from the SentenceTransformers library.",
+      "The semantic search pipeline is powered by all-MiniLM-L6-v2, which projects input text into a 384-dimensional dense vector space.",
+      "I chose all-MiniLM-L6-v2 because it provides a near-perfect balance of semantic accuracy, tiny memory footprint, and sub-50ms inference.",
+      "all-MiniLM-L6-v2 transforms natural language questions into normalized 384D mathematical tensors for cosine similarity comparisons.",
+      "The model runs locally within my Python FastAPI environment, avoiding high latency and recurring costs associated with cloud LLM APIs.",
+      "It is a 6-layer MiniLM sentence transformer fine-tuned on over 1 billion sentence pairs for clustering and semantic retrieval.",
+      "Because all-MiniLM-L6-v2 is lightweight (under 120MB), it loads directly into RAM on boot for instant cold-start responses.",
+      "The 384-dimensional output vectors are optimized for high-speed dot-product and cosine distance calculations.",
+      "It maps semantically similar phrases like 'tech stack' and 'what languages do you code in' to nearby vector coordinates.",
+      "You can see all-MiniLM-L6-v2 highlighted in the DAG architecture flow diagram right next to this chat window!"
     ]
   },
   {
@@ -835,16 +835,16 @@
       "Vector search pipeline"
     ],
     "answers": [
-      "Your query is tokenized and transformed into a 384-dimensional dense vector by all-MiniLM-L6-v2 in FastAPI[cite: 2, 14].",
-      "The server computes real-time cosine similarity between your input vector and pre-computed embeddings of my engineering knowledge base[cite: 2, 14].",
-      "Cosine similarity measures the angle between vectors: an angle close to 0 indicates a high semantic match regardless of specific keywords[cite: 2, 14].",
-      "The backend ranks the highest similarity score and returns the most accurate verified answer with sub-50ms response latency[cite: 2, 14].",
-      "It uses a hybrid search approach: checking for direct command overrides first, then falling back to dense vector similarity matching[cite: 4, 14].",
-      "Unlike rigid keyword search, it understands intent—matching 'Where do you study?' with answers about CMR University automatically[cite: 14].",
-      "Once calculated, the exact response time and match confidence percentage are returned as live telemetry badges in the chat[cite: 2, 4].",
-      "All vector matrices are cached in memory on FastAPI boot, eliminating slow disk reads during runtime search requests[cite: 14].",
-      "The pipeline runs entirely asynchronously via Uvicorn ASGI workers, preventing search operations from blocking other incoming traffic[cite: 2, 14].",
-      "The complete sequence: Client Input -> Tokenization -> 384D Vector Projection -> Cosine Scoring -> JSON Reply[cite: 2, 4]."
+      "Your query is tokenized and transformed into a 384-dimensional dense vector by all-MiniLM-L6-v2 in FastAPI.",
+      "The server computes real-time cosine similarity between your input vector and pre-computed embeddings of my engineering knowledge base.",
+      "Cosine similarity measures the angle between vectors: an angle close to 0 indicates a high semantic match regardless of specific keywords.",
+      "The backend ranks the highest similarity score and returns the most accurate verified answer with sub-50ms response latency.",
+      "It uses a hybrid search approach: checking for direct command overrides first, then falling back to dense vector similarity matching.",
+      "Unlike rigid keyword search, it understands intent—matching 'Where do you study?' with answers about CMR University automatically.",
+      "Once calculated, the exact response time and match confidence percentage are returned as live telemetry badges in the chat.",
+      "All vector matrices are cached in memory on FastAPI boot, eliminating slow disk reads during runtime search requests.",
+      "The pipeline runs entirely asynchronously via Uvicorn ASGI workers, preventing search operations from blocking other incoming traffic.",
+      "The complete sequence: Client Input -> Tokenization -> 384D Vector Projection -> Cosine Scoring -> JSON Reply."
     ]
   },
   {
@@ -855,16 +855,16 @@
       "What jobs are you interested in?"
     ],
     "answers": [
-      "I am looking for Full-Stack Developer, AI/LLM Integration Engineer, and Backend Software Engineer roles[cite: 14].",
-      "I am seeking software engineering internships, graduate engineering roles, and full-time developer positions[cite: 14].",
-      "I want to join teams building high-throughput REST APIs, autonomous AI-agent workflows, or scalable web architectures[cite: 2, 14].",
-      "My target roles focus on Python/FastAPI backend engineering, decoupled full-stack systems, and Generative AI implementation[cite: 2, 14].",
-      "I am eager to contribute to companies shipping dependable digital products that require strong backend and database foundations[cite: 2, 14].",
-      "I am open to roles as a Junior AI Engineer, Python Backend Developer, or Full-Stack Web Developer[cite: 14].",
-      "I thrive in engineering teams that value low-latency code, resilient system design, and clean API standards[cite: 2, 14].",
-      "I am available for on-site positions in Bengaluru, hybrid arrangements, or fully remote software engineering opportunities[cite: 2, 14].",
-      "I look for roles where I can bridge machine learning inference with dependable production web platforms[cite: 2, 14].",
-      "If your engineering team needs a developer who can ship production-ready APIs and AI systems, let's connect[cite: 2, 14]!"
+      "I am looking for Full-Stack Developer, AI/LLM Integration Engineer, and Backend Software Engineer roles.",
+      "I am seeking software engineering internships, graduate engineering roles, and full-time developer positions.",
+      "I want to join teams building high-throughput REST APIs, autonomous AI-agent workflows, or scalable web architectures.",
+      "My target roles focus on Python/FastAPI backend engineering, decoupled full-stack systems, and Generative AI implementation.",
+      "I am eager to contribute to companies shipping dependable digital products that require strong backend and database foundations.",
+      "I am open to roles as a Junior AI Engineer, Python Backend Developer, or Full-Stack Web Developer.",
+      "I thrive in engineering teams that value low-latency code, resilient system design, and clean API standards.",
+      "I am available for on-site positions in Bengaluru, hybrid arrangements, or fully remote software engineering opportunities.",
+      "I look for roles where I can bridge machine learning inference with dependable production web platforms.",
+      "If your engineering team needs a developer who can ship production-ready APIs and AI systems, let's connect!"
     ]
   },
   {
@@ -875,16 +875,16 @@
       "Do you do freelance?"
     ],
     "answers": [
-      "Yes! I am actively open to contract engagements, freelance technical builds, and specialized consulting projects[cite: 14].",
-      "Absolutely. I take on freelance contracts for building custom FastAPI backends, AI chatbots, and full-stack platforms[cite: 2, 14].",
-      "I am available for contract work focusing on semantic search integrations, RESTful API design, and database modeling[cite: 2, 14].",
-      "Yes, if you have a product prototype or an enterprise system that needs engineering, I would love to collaborate[cite: 2, 14].",
-      "I take on selective freelance projects where I can build dependable, production-ready web software from scratch[cite: 2, 14].",
-      "Yes! I can help you design and deploy low-latency AI assistants, e-commerce ordering flows, or custom internal dashboards[cite: 2, 4, 14].",
-      "I am open to both short-term architectural sprints and longer-term contract software development agreements[cite: 14].",
-      "Certainly. You can reach out directly via vigneshblrind@gmail.com with your project scope and timeline to get started[cite: 2, 14].",
-      "Yes, I offer freelance expertise in Python, FastAPI, relational SQL database design, and interactive frontend development[cite: 2, 14].",
-      "I'm always excited to build great products on contract—feel free to click 'Let's Collaborate' in the home section[cite: 2]!"
+      "Yes! I am actively open to contract engagements, freelance technical builds, and specialized consulting projects.",
+      "Absolutely. I take on freelance contracts for building custom FastAPI backends, AI chatbots, and full-stack platforms.",
+      "I am available for contract work focusing on semantic search integrations, RESTful API design, and database modeling.",
+      "Yes, if you have a product prototype or an enterprise system that needs engineering, I would love to collaborate.",
+      "I take on selective freelance projects where I can build dependable, production-ready web software from scratch.",
+      "Yes! I can help you design and deploy low-latency AI assistants, e-commerce ordering flows, or custom internal dashboards.",
+      "I am open to both short-term architectural sprints and longer-term contract software development agreements.",
+      "Certainly. You can reach out directly via vigneshblrind@gmail.com with your project scope and timeline to get started.",
+      "Yes, I offer freelance expertise in Python, FastAPI, relational SQL database design, and interactive frontend development.",
+      "I'm always excited to build great products on contract—feel free to click 'Let's Collaborate' in the home section!"
     ]
   }
 ]
